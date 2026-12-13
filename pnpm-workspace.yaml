@@ -15,5 +15,3 @@ trustPolicyExclude:
   - 'semver@5.7.2 || 6.3.1'
 
 minimumReleaseAge: 10080
-overrides:
-  rolldown: 1.2.5
